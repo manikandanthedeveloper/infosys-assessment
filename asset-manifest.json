@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/infosys-assessment/static/css/main.396621f5.css",
+    "main.js": "/infosys-assessment/static/js/main.3e9e9f63.js",
+    "index.html": "/infosys-assessment/index.html",
+    "main.396621f5.css.map": "/infosys-assessment/static/css/main.396621f5.css.map",
+    "main.3e9e9f63.js.map": "/infosys-assessment/static/js/main.3e9e9f63.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.396621f5.css",
+    "static/js/main.3e9e9f63.js"
+  ]
+}
