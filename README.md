@@ -254,37 +254,37 @@ npm run preview
 
 ### Dashboard
 
-<img width="1272" height="658" alt="Dashboard" src="https://github.com/user-attachments/assets/f406820f-c406-4fa4-b45c-d7b0314ab22d" />
+<img width="1272" height="658" alt="Dashboard" src="https://github.com/user-attachments/assets/efa7433d-a367-4029-bbf2-3be966091be2" />
 
 
 ### Monthly Rewards
 
-<img width="1247" height="486" alt="Monthly Reward" src="https://github.com/user-attachments/assets/30498ede-b96f-4bb0-9249-a396e7d5c9b3" />
+<img width="1247" height="486" alt="Monthly Reward" src="https://github.com/user-attachments/assets/51a3950f-63e9-44a4-9148-da193eb6398a" />
 
 
 ### Total Rewards
 
-<img width="1256" height="275" alt="Total Rewards" src="https://github.com/user-attachments/assets/ea98fdc3-862a-403a-ae74-cba0c33e1067" />
+<img width="1256" height="275" alt="Total Rewards" src="https://github.com/user-attachments/assets/d6c443f5-6c9d-4555-afc8-16ba77dd02f4" />
 
 
 ### Transactions
 
-<img width="463" height="609" alt="Transactions" src="https://github.com/user-attachments/assets/6cbb27c8-dcad-4d91-97db-95ecb9b4dccb" />
+<img width="463" height="609" alt="Transactions" src="https://github.com/user-attachments/assets/d02c4caa-6df9-465c-a185-a0cab0fb735c" />
 
 
 ### Loading State
 
-<img width="1288" height="675" alt="Loading" src="https://github.com/user-attachments/assets/e06413cb-502e-4169-afb1-12c72e0fb6c1" />
+<img width="1288" height="675" alt="Loading" src="https://github.com/user-attachments/assets/bf0dd0b9-3c5f-4ebf-94a9-a84ff06f0eea" />
 
 
 ### Empty State
 
-<img width="1254" height="612" alt="Empty state" src="https://github.com/user-attachments/assets/6315b4f0-e612-4ac1-aacf-97bbfb5bdcff" />
+<img width="1254" height="612" alt="Empty state" src="https://github.com/user-attachments/assets/60fb1704-1b1f-4ab7-bf0d-8709f22a0aa4" />
 
 
 ### Error State
+<img width="1320" height="417" alt="Error" src="https://github.com/user-attachments/assets/9476639f-e125-413e-a0db-72c4747c7135" />
 
-<img width="1320" height="417" alt="Error" src="https://github.com/user-attachments/assets/711b0da8-e743-4ddd-897c-a90ca21e84dc" />
 
 
 ---
